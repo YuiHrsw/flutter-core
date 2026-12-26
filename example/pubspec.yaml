@@ -1,0 +1,11 @@
+name: flutter_core_workbench
+description: Material 3 Gallery for flutter-core, the portable declarative UI framework.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter_core:
+    path: ..
